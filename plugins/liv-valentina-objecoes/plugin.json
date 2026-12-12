@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "liv-valentina-objecoes",
+  "version": "1.1.0",
+  "description": "Pare de responder objeção no improviso. A Valentina diagnostica a objeção de fechamento do seu cliente no seguro de vida pelo método LIV: o que ele quis dizer, onde a condução falhou, como contornar e como evitar na próxima vez. Material da Jornada LIV, de Michele Grave.",
+  "author": {
+    "name": "Michele Grave"
+  },
+  "keywords": [
+    "seguro de vida",
+    "objeções",
+    "vendas",
+    "corretor",
+    "LIV"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LIV Valentina Objeções",
+        "shortDescription": "Objeções no seguro de vida",
+        "longDescription": "Pare de responder objeção no improviso. A Valentina diagnostica a objeção de fechamento do seu cliente no seguro de vida pelo método LIV: o que ele quis dizer, onde a condução falhou, como contornar e como evitar na próxima vez. Material da Jornada LIV, de Michele Grave. Você manda a fala exata do cliente e ela devolve a leitura da objeção, a categoria raiz, a causa, o contorno (racional, emocional, analogia, frase de efeito, pergunta de PNL e âncora de valor), como conduzir na prática, as perguntas da Reunião 1 que teriam evitado a objeção e uma técnica (Conselheiro, Espelhamento ou Rotulagem). Base: Mapa de Objeções LIV (100 objeções), 101 Perguntas e as três técnicas de condução. Se você já passou a transcrição da Reunião 1 pelo LIV Jarbas, anexe o relatório dele e a Valentina mostra como tratar cada objeção que pode aparecer na Reunião 2.",
+        "developerName": "Michele Grave",
+        "category": "Other",
+        "capabilities": [
+          "skills"
+        ],
+        "defaultPrompt": [
+          "O cliente disse: “vou pensar”. Como eu contorno?",
+          "Não sei qual erro cometi nessa venda",
+          "Tenho o relatório do Jarbas: como trato as objeções da minha Reunião 2?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

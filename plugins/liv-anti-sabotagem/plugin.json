@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "liv-anti-sabotagem",
+  "version": "1.1.0",
+  "description": "Agente de execução da Mentoria LIV: ajuda o corretor a transformar o sabotador do laudo em ação prática, hoje ou na semana, com checklist simples e foco em constância. Não faz diagnóstico e não substitui a mentora.",
+  "author": {
+    "name": "Michele Grave"
+  },
+  "keywords": [
+    "seguro de vida",
+    "sabotadores",
+    "execução",
+    "mentoria LIV",
+    "corretor"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LIV Anti-Sabotagem",
+        "shortDescription": "Execução e anti-sabotagem",
+        "longDescription": "Agente de execução da Mentoria LIV: ajuda o corretor a transformar o sabotador do laudo em ação prática, hoje ou na semana, com checklist simples e foco em constância. Não faz diagnóstico e não substitui a mentora. Você traz o laudo e as notas dos sabotadores, diz o que está travando (ou o que quer organizar) e recebe: o que fazer, quanto tempo, o objetivo real e o que não é o objetivo. Base: planos de ação por sabotador, Manual de Campo, e-book Sabotadores e Hábitos, Guia de Estratégia LIV e a trilha atual da Jornada LIV.",
+        "developerName": "Michele Grave",
+        "category": "Other",
+        "capabilities": [
+          "skills"
+        ],
+        "defaultPrompt": [
+          "Quero organizar minhas ações de hoje ou da semana.",
+          "Meu sabotador apareceu hoje. Me ajuda a transformar isso em ação prática.",
+          "Estou travado agora. O que eu faço nos próximos 30 minutos?"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

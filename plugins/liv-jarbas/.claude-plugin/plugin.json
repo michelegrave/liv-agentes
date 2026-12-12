@@ -1,0 +1,8 @@
+{
+  "name": "liv-jarbas",
+  "version": "1.0.0",
+  "description": "Auditor da Reunião 1 da Mentoria LIV (LIV PRO e LIV MASTER): analisa a transcrição da reunião de diagnóstico, dá nota e parecer, aponta as lacunas e prevê as objeções da Reunião 2, com relatório em HTML para levar à Valentina.",
+  "author": {
+    "name": "Michele Grave"
+  }
+}

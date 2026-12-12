@@ -1,0 +1,26 @@
+{
+  "name": "liv-agentes",
+  "owner": {
+    "name": "Michele Grave"
+  },
+  "plugins": [
+    {
+      "name": "liv-valentina-objecoes",
+      "source": "./plugins/liv-valentina-objecoes",
+      "description": "Pare de responder objeção no improviso. A Valentina diagnostica a objeção de fechamento do seu cliente no seguro de vida pelo método LIV: o que ele quis dizer, onde a condução falhou, como contornar e como evitar na próxima vez. Material da Jornada LIV, de Michele Grave.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "liv-anti-sabotagem",
+      "source": "./plugins/liv-anti-sabotagem",
+      "description": "Agente de execução da Mentoria LIV: ajuda o corretor a transformar o sabotador do laudo em ação prática, hoje ou na semana, com checklist simples e foco em constância. Não faz diagnóstico e não substitui a mentora.",
+      "version": "1.1.0"
+    },
+    {
+      "name": "liv-jarbas",
+      "source": "./plugins/liv-jarbas",
+      "description": "Auditor da Reunião 1 da Mentoria LIV (LIV PRO e LIV MASTER): analisa a transcrição da reunião de diagnóstico, dá nota e parecer, aponta as lacunas e prevê as objeções da Reunião 2, com relatório em HTML para levar à Valentina.",
+      "version": "1.0.0"
+    }
+  ]
+}

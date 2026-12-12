@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<!--
+MODELO DO RELATÓRIO HTML DO LIV JARBAS
+Instruções para quem gera o arquivo (o agente):
+- Substitua cada [[CAMPO]] pelo conteúdo real. Repita as linhas e os cartões quando precisar.
+- Nunca inclua nome, documento, endereço ou valores do cliente. Escreva "o cliente".
+- Mantenha o bloco <script type="application/json" id="liv-jarbas-r1"> atualizado: é ele que ajuda a Valentina a ler o relatório.
+- Mantenha o arquivo autocontido (sem imagens nem fontes externas).
+- Nome do arquivo: LIV-Jarbas-Relatorio-R1-[[AAAA-MM-DD]].html
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="liv-relatorio" content="jarbas-r1-v1">
+<title>LIV Jarbas | Relatório da Reunião 1</title>
+<style>
+  :root { --navy:#14243F; --olive:#8A9A5B; --olive-soft:#EEF1E4; --ink:#1F2937; --muted:#5B6575; --line:#E3E6EC; --ok:#2F7D4F; --warn:#B7791F; --bad:#B42318; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:#F6F7F9; line-height:1.55; }
+  header { background:var(--navy); color:#fff; padding:28px 20px; }
+  header .wrap, main { max-width:880px; margin:0 auto; }
+  header small { color:#C9D3B0; letter-spacing:.12em; text-transform:uppercase; font-size:12px; }
+  header h1 { margin:6px 0 0; font-size:26px; }
+  main { padding:20px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin:16px 0; }
+  h2 { margin:0 0 10px; font-size:18px; color:var(--navy); }
+  h3 { margin:14px 0 4px; font-size:15px; color:var(--navy); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--olive-soft); color:var(--navy); }
+  .kpis { display:flex; gap:12px; flex-wrap:wrap; }
+  .kpi { flex:1 1 150px; background:var(--olive-soft); border-radius:10px; padding:12px 14px; }
+  .kpi b { display:block; font-size:24px; color:var(--navy); }
+  .badge { display:inline-block; padding:2px 10px; border-radius:999px; font-size:13px; font-weight:600; color:#fff; }
+  .ok { background:var(--ok); } .warn { background:var(--warn); } .bad { background:var(--bad); }
+  .obj { border-left:4px solid var(--olive); background:#FAFBF6; border-radius:8px; padding:10px 14px; margin:10px 0; }
+  .obj q { font-weight:600; color:var(--navy); quotes:"“" "”"; }
+  .obj p { margin:4px 0; font-size:14px; }
+  .tag { font-size:12px; color:var(--muted); }
+  .valentina { background:var(--navy); color:#fff; border-radius:12px; padding:16px 20px; }
+  .valentina h2 { color:#fff; } .valentina code { display:block; background:rgba(255,255,255,.1); padding:10px 12px; border-radius:8px; white-space:pre-wrap; font-size:14px; }
+  footer { color:var(--muted); font-size:12px; text-align:center; padding:16px 20px 28px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <small>LIV · Jarbas · Auditor da Reunião 1</small>
+  <h1>Relatório da Reunião 1</h1>
+  <div class="tag" style="color:#C9D3B0">Data da auditoria: [[DD/MM/AAAA]] · Corretor(a): [[nome do corretor, se ele informou; senão deixe em branco]]</div>
+</div></header>
+<main>
+
+<section>
+  <h2>Resumo executivo</h2>
+  <div class="kpis">
+    <div class="kpi"><b>[[NOTA]]/10</b>Nota geral</div>
+    <div class="kpi"><b>[[X]] de 8</b>Etapas cumpridas</div>
+    <div class="kpi"><b>[[SIM/NÃO]]</b>Cliente falou mais que o corretor</div>
+    <div class="kpi"><b><span class="badge [[ok|warn|bad]]">[[✅ Madura | ⚠️ Exige reforço | ❌ Alto risco]]</span></b>Veredito para a R2</div>
+  </div>
+  <p>[[Uma frase dizendo por que a nota ficou assim.]]</p>
+</section>
+
+<section class="valentina">
+  <h2>Objeções prováveis na Reunião 2</h2>
+  <p>Leve esta lista para a Valentina. Cada item mostra a objeção como o cliente falaria e a lacuna da Reunião 1 que a provoca.</p>
+</section>
+
+<section>
+  <!-- REPETIR um cartão por objeção (no máximo 5), da mais para a menos provável -->
+  <div class="obj">
+    <q>[[Objeção na fala do cliente, ex.: Vou pensar]]</q>
+    <p><b>Por que deve aparecer:</b> [[lacuna da R1, ex.: o cliente concordou, mas não verbalizou o benefício de resolver o problema]]</p>
+    <p><b>Trecho ou sinal na reunião:</b> [[trecho literal curto, sem dados pessoais, ou "não houve pergunta sobre..."]]</p>
+    <p><b>O que reforçar antes da R2:</b> [[uma pergunta ou ação concreta]]</p>
+    <span class="tag">Grupo: [[Urgência | Necessidade | Dinheiro | Confiança | Técnico]] · Risco ou etapa: [[ex.: Risco 1, Etapa 8]]</span>
+  </div>
+</section>
+
+<section>
+  <h2>Pontos fortes</h2>
+  <ul><li>[[ponto forte]]</li></ul>
+  <h2>Pontos fracos e erros críticos</h2>
+  <ul><li>[[ponto fraco]]</li></ul>
+</section>
+
+<section>
+  <h2>Os 5 riscos</h2>
+  <table>
+    <tr><th>Risco</th><th>Nota</th><th>Comentário</th></tr>
+    <tr><td>1. Capacidade de gerar renda</td><td>[[0-10]]</td><td>[[comentário curto]]</td></tr>
+    <tr><td>2. Doença, liquidez e patrimônio</td><td>[[0-10]]</td><td>[[...]]</td></tr>
+    <tr><td>3. Viver demais (longevidade)</td><td>[[0-10]]</td><td>[[...]]</td></tr>
+    <tr><td>4. Ausência precoce</td><td>[[0-10]]</td><td>[[...]]</td></tr>
+    <tr><td>5. Sucessão patrimonial</td><td>[[0-10]]</td><td>[[...]]</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Etapas da Reunião 1</h2>
+  <table>
+    <tr><th>Etapa</th><th>Cumpriu?</th><th>Comentário</th></tr>
+    <tr><td>Abertura e rapport</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 1: risco renda</td><td>[[✔️/❌]]</td><td>[[x de y perguntas obrigatórias]]</td></tr>
+    <tr><td>Etapa 2: patrimônio e doença</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 3: longevidade</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 4: ausência precoce</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 5: sucessão</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 6: entrada correta nos números</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 7: investigação de saúde</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+    <tr><td>Etapa 8: margem financeira e agendamento</td><td>[[✔️/❌]]</td><td>[[...]]</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Participação do cliente</h2>
+  <p>[[Quem falou mais, com o método da medida (tempo ou palavras) e a referência de cerca de 80% do cliente.]]</p>
+  <h2>Trechos-chave</h2>
+  <ul><li>[[trecho literal curto + o que ele mostra]]</li></ul>
+</section>
+
+<section>
+  <h2>Sugestões práticas de melhoria</h2>
+  <ul><li>[[ação concreta + aula da mentoria, ex.: Passo 4 | Módulo 6, Aula 8: Como encerrar a Reunião 1 (se você já estiver nesse módulo)]]</li></ul>
+  <h2>Se fosse minha reunião...</h2>
+  <p>[[Como aprofundar, em forma de sugestão, com perguntas do Arsenal.]]</p>
+  <h2>Ações imediatas antes da R2</h2>
+  <ol><li>[[ação 1]]</li><li>[[ação 2]]</li><li>[[ação 3]]</li></ol>
+</section>
+
+<section class="valentina">
+  <h2>Próximo passo: leve este relatório para a Valentina</h2>
+  <p>Abra a Valentina, anexe este arquivo e envie:</p>
+  <code>Valentina, aqui estão as objeções que podem aparecer na minha próxima reunião com o cliente (relatório do Jarbas em anexo). Como você sugere que eu trate cada uma, caso apareçam na conversa?</code>
+</section>
+
+<script type="application/json" id="liv-jarbas-r1">
+{
+  "tipo": "liv-jarbas-relatorio-r1",
+  "versao": "1",
+  "nota_geral": [[NOTA]],
+  "veredito": "[[madura | reforco | alto_risco]]",
+  "etapas_cumpridas": [[X]],
+  "objecoes_provaveis_r2": [
+    { "objecao": "[[como o cliente falaria]]", "grupo": "[[Urgência | Necessidade | Dinheiro | Confiança | Técnico]]", "lacuna_na_r1": "[[...]]", "reforco_antes_da_r2": "[[...]]" }
+  ],
+  "pedido_para_a_valentina": "Sugerir como tratar cada objeção listada, caso apareça na Reunião 2."
+}
+</script>
+</main>
+<footer>Relatório confidencial do corretor, gerado pelo LIV Jarbas (Mentoria LIV). Não contém dados pessoais do cliente.</footer>
+</body>
+</html>

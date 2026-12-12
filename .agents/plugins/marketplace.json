@@ -1,0 +1,44 @@
+{
+  "name": "liv-agentes",
+  "interface": {
+    "displayName": "LIV Agentes"
+  },
+  "plugins": [
+    {
+      "name": "liv-valentina-objecoes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/liv-valentina-objecoes"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "liv-anti-sabotagem",
+      "source": {
+        "source": "local",
+        "path": "./plugins/liv-anti-sabotagem"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "liv-jarbas",
+      "source": {
+        "source": "local",
+        "path": "./plugins/liv-jarbas"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

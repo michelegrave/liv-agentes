@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "liv-jarbas",
+  "version": "1.0.0",
+  "description": "Auditor da Reunião 1 da Mentoria LIV (LIV PRO e LIV MASTER): analisa a transcrição da reunião de diagnóstico, dá nota e parecer, aponta as lacunas e prevê as objeções da Reunião 2, com relatório em HTML para levar à Valentina.",
+  "author": {
+    "name": "Michele Grave"
+  },
+  "keywords": [
+    "seguro de vida",
+    "reunião 1",
+    "auditoria",
+    "mentoria LIV",
+    "corretor"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "LIV Jarbas | Auditor R1",
+        "shortDescription": "Auditor da Reunião 1",
+        "longDescription": "Auditor da Reunião 1 da Mentoria LIV (LIV PRO e LIV MASTER): analisa a transcrição da reunião de diagnóstico, dá nota e parecer, aponta as lacunas e prevê as objeções da Reunião 2, com relatório em HTML para levar à Valentina. Você cola ou anexa a transcrição da R1 e recebe: nota geral, pontos fortes e fracos, avaliação da abertura, dos 5 riscos e das 8 etapas, participação do cliente, gargalos que viram objeção na R2, sugestões com a aula certa da mentoria e o veredito. Base: roteiro oficial da R1 com as perguntas \"não pode faltar\", método Problema, Necessidade e Proteção, SPIN, Arsenal de Perguntas e a trilha atual da Jornada LIV.",
+        "developerName": "Michele Grave",
+        "category": "Other",
+        "capabilities": [
+          "skills"
+        ],
+        "defaultPrompt": [
+          "Gerar auditoria técnica da minha reunião de diagnóstico.",
+          "Já tenho a transcrição da Reunião 1: quero analisar.",
+          "Quais objeções posso encontrar na minha Reunião 2?"
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}
